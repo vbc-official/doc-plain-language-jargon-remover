@@ -1,0 +1,17 @@
+{
+  "name": "doc-plain-language-jargon-remover",
+  "displayName": "Editing Complex Technical Text into Plain, Accessible English (Biên tập văn bản kỹ thuật phức tạp sang ngôn ngữ phổ thông dễ hiểu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-plain-language-jargon-remover",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Editing Complex Technical Text into Plain, Accessible English | Biên tập văn bản kỹ thuật phức tạp sang ngôn ngữ phổ thông dễ hiểu - Viết lại văn bản kỹ thuật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-plain-language-jargon-remover (Biên tập văn bản kỹ thuật phức tạp sang ngôn ngữ phổ thông dễ hiểu) to my current task",
+    "Validate inputs and checklist for doc-plain-language-jargon-remover"
+  ]
+}
